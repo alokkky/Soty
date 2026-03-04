@@ -1,0 +1,1585 @@
+
+15/08/08
+--------------------------------------------------------------------------------------------------
+1. New Exciting look!!!
+2. Windows Vista compatible
+3. Purchase Input Cr error removed
+4. Amount range option removed
+5. Perfect amount variation using amount variation trackbar
+6. Now use yearly X entries without duplcation of Date
+7. Fully integrated with Tally 6.3 to 9.0, No need to import entries in Tally 6.3 to 9.0
+8. Create new ledgers directly within AUTO3
+9. Alter Old ledgers directly within AUTO3
+10. Import entries from MS Excel Sheet & Book Entries directly in Tally
+11. Short cut keys like Tally in Entry Screen like F4=Ctra,F5=Pymt etc.
+12. VAT rounding on/off
+13. Advance Calculator with equition feed/Memory options
+14. Interactive Tooltips for comfortable operations
+    Any much more.....
+
+19/08/08
+--------------------------------------------------------------------------------------------------
+1. Multiuser version now available
+2. Create dummy license server function added for XP/Vista 
+3. Automatically Server.txt file  creation
+4. Excel Sheet creation allowed for Registered Users
+5. Tall72 Vdown error removed
+6. CASH COMPARISION directly from Tally before BOOKING ENTRIES
+7. Showing ODBC error when updating ledgers removed
+8. Application file size reduced
+9. Databak.dat file added to installation directory for recovery
+	Error: Variable "TXAR" not found. or Variable "TXAR1" not found
+	Solution:	a. Delete "Data.dat" file from "\AUTO3"
+				b. Copy "Databak.dat" as "Data.dat" in "\AUTO3" folder
+	
+10. Due to bad "amount variation/rounding method/yearly x entries" Hanging problem removed 
+
+--------------------------------------------------------------------------------------------------
+21/08/08 [106]
+--------------------------------------------------------------------------------------------------
+1. Use "Entries in a day" for every "Entry Type" like monthly,weekly etc. excluding Yearly X Entries.
+
+--------------------------------------------------------------------------------------------------
+25/08/08 [107]
+--------------------------------------------------------------------------------------------------
+1. Numeric Overflow error removed
+2. Weekly Randomely Entry Type bug removed
+3. Please open Tally bug [No company opened in tally] removed when booking entries
+
+4. New "Use Reference Ledger" Module Added. Supports only Tally 6.3 & Higher Versions.
+		a. Update entries from Tally for specific Ledger,specific period.
+		b. Generate entries PERCENTWISE/AMOUNT wise for above entries.
+		c. Now Payment of one company can be booked as Receipt of other company.
+		   Every voucher entry can be Interchanged between two companies.
+		d. Sales can be booked as per Purchase entered in Tally.
+		e. Expenses can be booked using Ref. Ledger on same day or  -/+ days
+		f. Filter Tally Entries using Narration to generate new entries
+		g. Filter Tally Entries using Ref. Mode to generate new entries
+		h. Rounding method also available 
+		i. No restriction for Date Range in Demo version but entries can not be booked in Tally 
+--------------------------------------------------------------------------------------------------		
+25/08/08 [107+]
+--------------------------------------------------------------------------------------------------
+		a. Old narrations can be used.
+ 		b. ODBC Error for Vdown removed.
+ 		
+-------------------------------------------------------------------------------------------------- 		
+27/08/08 [108]		
+--------------------------------------------------------------------------------------------------
+1. Amount,VAT Amount, Narration can be altered from Display.
+2. "Use Old" options added to use old Entry paramaters like mode,debit led.,cr Led.,narration etc. in Use Ref Led. Option
+3. "Date Beyond Range" added for entries shifting to another period/year
+4. Multiple Voucher Entries Deletion for Reference Ledger's Entries on Just Single Click!!!
+
+--------------------------------------------------------------------------------------------------
+10/09/2008 [109]
+--------------------------------------------------------------------------------------------------
+1. Voucher Printing Facility Added 
+		files added:	1. vouchers.frx
+						2. vouchers.frt
+						3. reportpreview.app
+				
+2. Company name displayed on Entry Screen
+3. Ledger names can be copied to clipboard
+4. Daily Cash Comparision with Maximum, Minimum balance
+
+--------------------------------------------------------------------------------------------------
+11/092008 [109+]
+--------------------------------------------------------------------------------------------------
+1. Multiple voucher Deletion button added separately for Free use.
+2. help message for ODBC server
+3. What is AUTO3 with examples Added in MHTL format
+
+--------------------------------------------------------------------------------------------------
+14/10/2008 [111]
+--------------------------------------------------------------------------------------------------
+1. Date/amount restriction removed for entries generation except for Booking in tally
+2. Now multiple Ledgers can be posted/created thru MS Excel
+		Ledgertemplate.xls file added.
+3. Cash comparision error if Cash Opening Balance is "Zero" removed
+
+16/10/2008 [111+]
+1. Informative Message added when importing entries from Excel
+2. Ledger Imported can be displayed in AUTO before posting to Tally.
+
+17/10/2008 [112]
+1. Max50 characters condition added to Excel file
+2. 'Name [Max 50 Chrs]' bug removed from Import Ledgers from Excel
+3. 'Enter Valid Number' bug removed for X/Y days
+4. "Accept" button size & caption changed
+
+17/10/2008 [112+]
+1. Ref Field added separatelly in Entry & Display Screen
+2. Now "&" sign can be used in narrations
+3. Voucher nos will be blank instead of "0" if narration is empty in voucher printing
+
+23/11/2008 [113]
+1. OnlineSupport Added [ebapp.app,foxrun.*,onlinesupport.exe]
+2. Predefine dates added in EntryTemplate [entrytemplate.xls]
+3. Import from Excel Rs.12345/- restriction removed
+
+01/12/2008 [115]
+1. Server Port Setting option removed from AUTO
+2. Multicompany handling F1 for company selection
+3. Ledger Selection bug removed 
+4. Cash Comparision bug removed, now it shows message
+
+07/12/2008 [116]
+1. Multicompany handling F1 for company selection, BUG REMOVED
+2. Tally Connection repair added
+
+09/12/2008 [117]
+1. Application opening twicely prevented
+
+19/12/2008 [118]
+1. Daybook option added for columnar registers printing [with buyer name]
+2. Holiday option moved in 'Settings'
+
+06/01/2009 [119]
+1. Tax/VAT Classification for Sales/Purchase Entries
+	can be enabled from "Settings"
+	
+03/02/2009 [119+]
+1. Length 30 limitation removed when importing entries from Excel
+
+20/02/2009 [120]
+1. Now supports Tally9 Rel 3 (Beta) version
+2. Demo restriction extended upto 31-3-2002
+
+23/02/2009 [123]
+1. Now supports Tally9 ERP (Beta) version
+2. Use ref ledger cross dr/cr error removed
+
+26/02/2009 [124]
+1. Ultimate Columnwise Entries Import from Excel to Tally
+	[files : entriesreg.xls (1.0)]
+
+09/03/2009 [129]
+1. Ultimate Columnwise Entries Import from Excel to Tally
+	a. any Date separater character supportted.
+	b. Tax Classification Added.
+	c. 81 Extra Columns Added.
+	d. limitation of 20 chrs for ledgers extended to 50 chrs
+	[files : entriesreg.xls (1.1)]
+2. Voucher number column added in entry option
+3. Office 2007 format option removed from Import Excel
+4. Voucher/Ref no. column added for Import Excel
+	[files: entrytemplate.xls]
+5. Voucher no. field updated in Voucher printing
+	[files:vouchers.fr*]
+6. New Installer
+7. Automatic startup recovery for Txar error
+8. TallyPort Recovery added to Company Selection, Tally Restart Needed.
+
+21/03/2009 [130]
+1. Notification of Rounding diff for importing columnar entry added
+2. Reference Name error removed for entrytemplate.
+3. Vch. No & Ref No. column swapped in excel sheet
+	[files: entrytemplate.xls]
+
+29/03/2009 [131]	
+1. Clear sheet option added entriesreg.xls
+2. "Unlock amt column"  button added for eazy pasting from another sheet.
+3. Credit days column added for sales/purchase entries in entriesreg.xls
+4. Tax Classification corrected for CST
+	[files: entrytemplate.xls,ebapp.app]
+
+27/04/2009 [132]	
+1. Tally 4.5 Import bug removed
+2. Godown wise opening stock added for Items import from Excel to Tally
+	[itemtemplate.xls]
+
+21/06/2009 [133]	
+1. Import from Excel for multiple col. now speed up with percentage monitor
+
+08/07/2009 [134]
+1. Win 98 Licensing problem removed.
+2. entriesreg.xls (1.4) enhancements
+3. Some minor enhancements
+
+
+07/08/2009 [135]
+1. Date format bug removed for multi-mode excel sheet [EntryTemplate.xls]
+2. Warning messageb added for multiple delete screen
+3. Import of Items special chrs bug removed
+3. discount bug removed from Excel Register
+
+23/08/2009 [136]
+1. Multi Ref. Receipt Entry with Mode Class [multirec.xls]
+2. Now multi a/c Receipt & Payment [entriesreg.xls]
+		Pymt : For Single Debit & Multiple Credit Columns
+		Rcpt : For Single Credit & Multiple Debit Columns
+
+03/09/2009 [137]
+1. Export daybook to Excel with Inventory added
+2. Voucher Number column added for exporting to Excel
+
+09/09/2009 [138]
+1. Voucher Printing enhacements.
+2. EntryTemplate.xls date format bug [30th & 31st date] removed.
+3. Use old Voucher No. column in Use Ref. Led added.
+
+17/09/2009 [139]
+1. EntriesReg.xls changed [rev 1.6], setting sheet added.
+2. Cost Center column added in Entries Reg [Cost center name must be exist in Tally]
+3. Cost Catagory column added in Entries Reg [Cost Catagory name must be exist in Tally, if ACTIVATED]
+4. Two New Modes added in Entriesreg.xls:
+		Rcpt-X : For Single Debit & Multiple Credit Columns
+		Pymt-X : For Single Credit & Multiple Debit Columns
+5. Export Ledger & Items to Excel with Opening/Clg Balances & VAT Rate for Items from Daybook
+		
+24/09/2009 [140]
+1. Now serial number will be generated on LAN ID where HD not supported.
+
+24/09/2009 [141]
+1. SDF import for Tally 4.5 / 5.4 problem solved
+2. "Alias not found" error removed
+3. Automatic ledger updation stopped for everytime.
+
+
+28/10/2009 [142+143]
+1. EntriesReg.xls [Rev 1.7] : [Delete old entriesregx.xls]
+		a. Vouchertype bug removed
+		b. Cost Center & Catagory added for every column
+	
+28/10/2009 [144]
+1. Cost Centers for Jrnl also.
+
+28/10/2009 [145]
+1. Ledger Names / Reference width increased upto 55 characters, even though in Tally.Erp is only 51 characters
+
+27/11/2009 [146-147]
+1. Now there is no need to re-open tally to view daybook after using AUTO.
+2. Multilevel pricelist import from Excel
+3. Minor enhancements
+
+18/12/2009 [148-149]
+1. Run Tally4.5 in XP/Vista/Windows7 using Eazy AUTO3.
+2. Import Vertical Daybook Entries from Excel using Import Daybook.
+3. Some errors like "alias not found." in Entry option removed.
+4. Annexure "J" for MVAT Form 704 : TIN wise sales/purchase summary to excel added for Registered / STeasy users.
+
+2/01/2010 [150-151]
+1. Monthly last period less than a year generates 12 entries, now solved
+
+12/01/2010 [152]
+2. List in Excel for Ledger Accounts added on "~" hotkey
+3. Annexure "J" added for AUTO Demo also.
+
+	--------------------------------------------------------------------------------------------------
+	20-7-2010 [4.000] EAZY AUTO4
+	--------------------------------------------------------------------------------------------------
+	1. Complete new look.
+	2. Online Licensing option added.
+				a. online activation
+				b. offline activation
+				c. Now license can be Surrendered for shifting the PC
+				d. License Server Installation for server PC
+				e. Portable License also available.
+				
+	3. Password protection added for login.
+	4. Season option added for entries to be generated.
+	5. 7 days Trial Request & Activation is now enabled. [Deactivated from 1-1-2012]
+	6. Tally4.5 running problem for Win7 solved.
+	7. 5 Decimals for Vertical Daybook for Excel2Tally Import
+	8. 5 Dr & 5 Cr Excel Voucher Entry Template added under Import for Excel
+	9. enhanced : 5 Dr & 5 Cr Excel Voucher Entry Template added under Import for Excel
+	10. Subgroups import from Excel added.
+	11. Import from Excel added to display form, for voucher printing after altering entries in excel 
+	12. New Payment Voucher print format added
+	13. Invetory option added to columnar register to import from excel
+					[entriesreg.xls {rev 1.8}]
+	14. "T" Shape Cash Book printing option added
+	15. Part No. & Description columns added for import items from excel
+
+
+	--------------------------------------------------------------------------------------------------
+	10-8-2010 [4.001-4.009] EAZY AUTO4
+	--------------------------------------------------------------------------------------------------
+	1. Minor enhancements
+	2. Yearly X entries range broaden from 364 to 9999 entries with warning
+	3. Shortcut alt+x added to unconditional exit
+	4. Licensing enhanced.
+
+	--------------------------------------------------------------------------------------------------
+	13-8-2010 [4.010] EAZY AUTO4
+	--------------------------------------------------------------------------------------------------
+	1. Timezone detection added for licensing
+	2. Use Ref Led. entries generation problem solved.
+
+	--------------------------------------------------------------------------------------------------
+	12-11-2010 [4.011]
+	--------------------------------------------------------------------------------------------------
+	1. Licensing support for dynamic disks
+	2. Excel to Tally.Erp 2.1 release support
+	3. List of Ledgers for Excel bug removed
+
+	--------------------------------------------------------------------------------------------------
+	7-12-2010 [4.012]
+	--------------------------------------------------------------------------------------------------
+	1. Excel to Tally.Erp 2.1 release with inventory support 
+	2. New ledgers to be created list is now added while importing entries from excel
+	3. "T" Shape Cashbook processing error removed
+
+	--------------------------------------------------------------------------------------------------
+	8.12.2010 [4.014]
+	--------------------------------------------------------------------------------------------------
+	1. Main menu re-arranged
+	2. Undo Delete option added for entries booked automatically
+	3. Voucher number/ ledger name / ref contains spl chr bug removed.
+	4. VAT Classification added for generated entries
+	5. 5% added for VAT classification to entriegreg.xls
+	6. Error reporting enhanced for Tally.Erp9 Rel 2.1
+	7. Windows 64Bit support
+
+	--------------------------------------------------------------------------------------------------
+	11.1.2011 [4.015-4.017]
+	--------------------------------------------------------------------------------------------------
+	1. IE Offline mode enhancement
+	2. Use Ref Ledger bug cleared
+
+	--------------------------------------------------------------------------------------------------
+	21.1.2011 [4.018]
+	--------------------------------------------------------------------------------------------------
+	1. Now multiple invetory can be imported using entriesreg.xls [entriesreg.xls 2.0]
+	2. Demo restriction added for entriesreg.xls to 12,00,000/- & date range 2001-02
+	3. Import from excel, menu re-arranged
+	4. Items can be imported using sub groups [itemtemplate.xls], demo restrictions applied.
+
+	--------------------------------------------------------------------------------------------------
+	17.2.2011 [4.019 - 4.021]
+	--------------------------------------------------------------------------------------------------
+	1. entryregxls 2.3
+	2. excel ledger list improved
+	3. hdays error removed.
+	4. Inventory error removed for entryregx.xls
+	5. some minor enhancements
+
+	--------------------------------------------------------------------------------------------------
+	21.2.2011 [4.023-4.025]
+	--------------------------------------------------------------------------------------------------
+	1. Licensing enhancements
+
+	--------------------------------------------------------------------------------------------------
+	22.2.2011 [4.026]
+	--------------------------------------------------------------------------------------------------
+	1. Daybook Import from Excel : now there is no need to enter date/mode for every line for the same voucher.
+	2. Entriegreg.xls [2.4]: Now multiple accounting allocations are possible for multiple inventory.
+
+	--------------------------------------------------------------------------------------------------
+	23.2.2011 [4.027]
+	--------------------------------------------------------------------------------------------------
+	1. New module added for multi Dr/Cr/Mode entries.
+		Now no need to save excel sheet in MS 95 excel format. 
+		Just generate entries & book to Tally.
+	2. Entries from excel daybook can not be booked, if new ledgers not exist in tally.	
+		
+	--------------------------------------------------------------------------------------------------	
+	23.2.2011 [4.028]
+	--------------------------------------------------------------------------------------------------
+	1. Standard price list can be imported while importing new items from excel
+
+	--------------------------------------------------------------------------------------------------
+	3.3.2011 [4.029]
+	--------------------------------------------------------------------------------------------------
+	1. Trial Restrictions for Excel to Tally.
+
+	--------------------------------------------------------------------------------------------------
+	7.3.2011 [4.030]
+	--------------------------------------------------------------------------------------------------
+	1. Now create multiple templates anywhere, & import to EazyAuto4 without copying generated vouchers to AUTO folder
+	2. New ledgers name can be copied from 'New Ledgers' list to excel for importing to Tally.
+
+
+	--------------------------------------------------------------------------------------------------
+	7-4-2011 [4.031]
+	--------------------------------------------------------------------------------------------------
+	1. Licensing enhancement for RAID Drives
+	2. Inventory can be booked for Party Ledger Name from EntryReg.xls
+	3. New Ledgers can be automatically created from 'New Ledgers' list.
+	4. Excel sheets can be MAPPED to entriesreg.xls, so there is no need to copy paste columns to EntryTemplate!!!
+
+	--------------------------------------------------------------------------------------------------
+	11-4-2011 [4.032]
+	--------------------------------------------------------------------------------------------------
+	1. Automatic entrywise Group totals for multirow amounts for multi-inventory. 
+	   So there is no need to enter totals in first row of each entry in case of multi-inventory items for single entry.
+	2. Forms to Receive & Issue columns added for CST Sales in entriesreg.xls, Tax Classification Compulsory.
+
+	--------------------------------------------------------------------------------------------------
+	6-5-2011 [4.033]
+	--------------------------------------------------------------------------------------------------
+	1. Entryreg.xls [rev 2.52], Roundiff column updated
+	2. error fixed after columnar reg export to excel
+
+	--------------------------------------------------------------------------------------------------
+	28-5-2011 [4.034]
+	--------------------------------------------------------------------------------------------------
+	1. Copy Ledgers with non-zero closing balances to new company option added, (in Tools & Report)
+	2. "Primary Cost Catagory" for blank catagory error removed while importing from excel
+	3. Now excel template has focus, after clicking "Use Template"
+
+	4. Now Inventory can be imported thru Daybook excel template.
+	5. "Generate Entries" option added for Daybook,MultiMode entry templates.
+	6. Vchtotdif error removed while selecting DayBook option
+	7. Vchtotdif window removed after refreshing daybook entries
+	8. VoucherType column added for verticle daybook to be imported from excel
+
+
+	9. While importing ledgers or items, duplicates automatically will be removed.
+	10. Demo restrictions changed for Excel to Tally, now no date & amt restrictions.
+	11. VoucherType Column added for Multimode Entry Templates
+	12. Now EazyAUTO4 has focus after generating entries in excel.
+
+	13. New Ledger Template, now no need to save template in Excel95 format nor close the file while importing ledgers.
+	14. Reminder about license expiry added, it will be activated before 30 days of expiry.
+
+	--------------------------------------------------------------------------------------------------
+	30-5-2011 [4.035]
+	--------------------------------------------------------------------------------------------------
+	1. License info. added in licesing.
+	2. "Account does not exist" message removed while selecting ledger in Entry Options.
+	3. Special characters will be filtered while importing from excel.
+
+	--------------------------------------------------------------------------------------------------
+	4-6-2011 [4.036]
+	--------------------------------------------------------------------------------------------------
+	1. Now licensing improvement for RAID drives
+
+	--------------------------------------------------------------------------------------------------
+	10-6-2011 [4.037]
+	--------------------------------------------------------------------------------------------------
+	1. Now list of Items to be created will be displayed while Vouchers importing from excel, columnar reg & daybook
+	2. Addonlist error removed
+	3. Error while starting up in Windows7-64Bit, removed
+	4. Addon improvement for Delex for Contra & Payment Mode
+
+	--------------------------------------------------------------------------------------------------
+	21-6-2011 [4.038]
+	--------------------------------------------------------------------------------------------------
+	1. Minus assessable value in sales entry from Excel, cleared
+	2. Voucher Amt diff, while Invoice mode, can be ignored disabling invoice mode from settings
+	3. Now there is no need to ENABLE "active content / macros" while opening templates from EazyAuto
+	4. LedgerWidth increased to 75 chrs for Add-on provided by us.
+
+	--------------------------------------------------------------------------------------------------
+	25-6-2011 [4.039]
+	--------------------------------------------------------------------------------------------------
+	1. Add-on now available to generate auto sales with single Item Sales.
+	2. Now Pc name can be found on which license is active for ease.
+	3. Entries Generation process improved for small amounts
+
+	--------------------------------------------------------------------------------------------------
+	30-6-2011 [4.040]
+	--------------------------------------------------------------------------------------------------
+	1. Now no need to save template in Excel95 format, just generate items.
+	2. Now you may Import Items from another sheet to template.
+	3. Alias,Category,Remark column added for Items to be imported from Excel
+
+	--------------------------------------------------------------------------------------------------
+	4-7-2011 [4.041]
+	--------------------------------------------------------------------------------------------------
+	1. Debit Note,Credit Note entries can be refreshed from Excel Daybook
+	2. Excel Entries can be booked using Ledger alias & Item Part No.
+
+	--------------------------------------------------------------------------------------------------
+	8-7-2011 [4.042]
+	--------------------------------------------------------------------------------------------------
+	1. "Sales @ 0%" TaxClassification error cleared
+	2. Taxclassification error cleared while importing entries from Excel without Inventory.
+	3. Taxclassification error cleared while importing entries from Excel with Inventory.
+
+	4. Import "Bank Statements" from excel without any modication to statement & book in Tally.
+		Supported Banks : ICICI Bank, IDBI Bank, Axis Bank, SBI
+		
+	5. License can be renewed / update using "Update" button.
+	6. "Multi Vch Deletion" / "Annexture J" options removed.
+
+	--------------------------------------------------------------------------------------------------
+	22-7-2011 [4.043]
+	--------------------------------------------------------------------------------------------------
+	1. Product Update checking / downloading is now available from main screen.
+	2. Some enhancements in usereference ledger option.
+
+	--------------------------------------------------------------------------------------------------
+	6-8-2011 [4.044]
+	--------------------------------------------------------------------------------------------------
+	1. "Debit Note","Credit Note" modes bug cleared for "Vouchers "(Multiple Modes)" Entries import from Excel.
+	2. Some Licensing enhancements, "Update Lic" button added to License Info. screen
+	3. Godown Added, for AutoInventory Generater.
+	4. Negative amount bug cleared for AutoInventory Generater in purchase.
+	5. Now all excel templates panes unFreezed, can be freezed using button provided
+
+	--------------------------------------------------------------------------------------------------
+	7-8-2011 [4.045]
+	--------------------------------------------------------------------------------------------------
+	1. Narration length increased as per Tally Length in "T" Shape CashBook
+	2. "Undo Booked Entries" option added to "Columnar Voucher Register" in Excel to Tally
+
+	--------------------------------------------------------------------------------------------------
+	12-8-2011 [4.046]
+	--------------------------------------------------------------------------------------------------
+	1. VAT Allocation were negative while autogenerating sales entries, now cleared for Tally.ERP9 Rel 3.0
+	2. Credit Limit column added while importing ledgers from Excel
+	3. Add-on added for Multi Ref. Journal entries from Excel.
+
+	--------------------------------------------------------------------------------------------------
+    [4.047] 15-8-2011 
+    --------------------------------------------------------------------------------------------------
+      1. VAT Allocation were negative while autogenerating sales entries, now cleared for Tally.ERP9 Rel 3.2
+      2. Now Rows and Columns can be resized,formatted for all excel templates 
+      3. Change color scheme & wallpaper by Rightclick on main screen.
+      4. Check online update enhanced with whats new.
+
+--------------------------------------------------------------------------------------------------
+[4.048] 20-8-2011 
+--------------------------------------------------------------------------------------------------
+      1. Items having unit name as "Units" or "Unit" were not be imported from Excel, now cleared.
+      2. Right Clicking on "Use Template" fresh template were not being opened for Item Template, now cleared.
+      3. "Quantity" instead of "Amount" in "Set Entry Option" screen, now cleared.
+      4. Now you can book entries to appropriate ledger accounts instead of Suspense A/c while importing Bank Statements.
+         -You may add your own column or alter existing particulars column for ledger accounts.
+         -And set appropriate column name for "Led. A/c" in Manage Banks.
+      5. Online Update checking bug was introduced in 4.047, now cleared. Please manually download rev. 4.048
+
+--------------------------------------------------------------------------------------------------
+[4.049] 16-9-2011 
+--------------------------------------------------------------------------------------------------
+	1. While refreshing entries form columnar register, it shows window names "Multi" with data, now disabled.
+	2. While creating new ledger from columnar register, it show "crlimit" error, now cleared.
+	3. Ehancements in Import BankStatements
+	   a. Update Ledgers button added for selection of Bank / Supense Ledger a/cs
+	   b. Column names entered in "Manage Banks" in lower case will treated as capital letters
+	   c. Statestics with op/clg balances for Entries imported.
+	   d. Bank Templates now indexed on their names.
+	   e. Demo restriction changed, now any amount & date can be used to check this option
+	   f. Duplicate Bank Template saving disabled.
+	   g. "Manage Banks" can be accessed even clicking on "Bank Name" combo
+	   h. "Single Amount Column" combo box bug cleared.
+	   i. "Banks List" refreshes after adding / saving in "Manage Banks"
+  	   j. Validations added while editing / saving Bank Templates.
+	   k. Validations added while importing statement to avoid booking errors.
+	4. A new voucher mode added in columnar entries register : Jrnl-X
+	   Using this mode you can make journal entries with single credit & multiple debits.
+	   
+--------------------------------------------------------------------------------------------------
+[4.050]	16-10-2011
+--------------------------------------------------------------------------------------------------
+     1. Fixed : Addons on client pc not displayed
+     2. State Name & CST columns added for Ledger Template
+     3. Fixed : decimal difference in Qty in Auto Invetory addon
+     4. Fixed : xml code display while posting data
+     5. Performance improved while refreshing data from excel
+     6. Fixed : Daybook from Tally to EazyAUTO bug for Tally.ERP9 Rel 3.2    
+     7. Warning message while exiting AutoEntry screen for Undo Entries
+     8. Previously entries will be cleared from EazyAUTO after exiting AutoEntry screen
+     9. Fixed : Wrong entries display for Bank Statement screen from AUTOEntry screen
+    10. "Inventory Off" button added for AutoEntry in InventoryDetails for regular entries generation.
+    11. You can make Sales/Purchase entries without actual inventory to get commodity code wise reports.
+    	-Just create commodity codes in Tally.
+    	-Create Stock Item exactly as Sales or Purchase Ledger & set commodity code for the Item
+    	-Set Tax Classification for Ledgers in Tally.
+		-In EazyAUTO4 in setting check mark on 
+			* "Enable Commodity Code for entries"
+			* "Enable Tax Classification for Sales/Purchase"
+		And use "Columnar Voucher Register" to make Sales / Purchase entries from Excel to Tally.
+    12. "Invoice Date" column added for purchase entries from excel
+
+--------------------------------------------------------------------------------------------------    
+[4.051]	17-10-2011
+--------------------------------------------------------------------------------------------------
+	1. Improvements : Refresh time for Entries from Excel for Company having large no of ledgers.
+					 (Only works when TaxClassification is disabled in EazyAUTO4)
+	2. Improvements : New Ledgers detection while importing bank statements.
+	3. 		 Fixed  : Undo Entries bug was introduced in 4.050
+	4. 	   Addition : Delete unused ledgers from Tally under "Tools" option
+	5. Experimental : trying to solve "Printer Not Ready" error while booking entries (Delex-Addon)
+					  Warning : Please take backup each time before posting entries.
+					  
+					  
+--------------------------------------------------------------------------------------------------    
+[4.052]	31-10-2011
+--------------------------------------------------------------------------------------------------
+	1. 		 Fixed  : New Ledgers detection problem for Tally 7.2 while Importing Bank Statements etc.
+	2.		 Fixed  : Debit/Credit Note entries using multimode error
+	3.		 Fixed  : Voucher mode remain blank after refreshing entries without vch type using mulitmode.
+	4. Improvements : Import from Excel 2007 sheet now possible for PAN Card Club's add-on
+	5. Improvements : Entriesreg.xls - now some option will be hidden by default, like 
+						-"Import data from another sheet" options
+						-"Default groups" for auto ledger creation.
+	6. Improvements : While importing bank statement, auto4 will show list of new ledgers to be created while booking.
+	7. Improvements : Detects invalid column names while Importing Bank Statements from Excel
+
+--------------------------------------------------------------------------------------------------    
+[4.053]	29-11-2011
+--------------------------------------------------------------------------------------------------
+	1. Improvements : a. Now 65000 rows can be imported, previous limit was 16000 for entriesreg.xls
+					     entriesreg.xls [rev 2.60]
+					  b. Now detects for correct template revision while refreshing entries
+					  
+	2. 			New : New option added "Excel Add-ons" for Add-on users 
+	3.  		New	: Import data add-on for "Pravin Masale" distributors.
+	4.	   	  Fixed : "dbkentries.xls" Import error was introduced in 4.052
+	5. Improvements : Licensing Enhacenments 
+	6. Improvements : Tally Connectivity Enhacenments for older systems.
+	7. Improvements : Multilevel Price List has now very simple template
+	8. Improvements : Automatically fills Suspense A/c where Ledger names are blank in Import BankStatement
+	
+--------------------------------------------------------------------------------------------------    
+[4.054]	8-12-2011
+--------------------------------------------------------------------------------------------------
+	1. 			New : Now you can use formulae instead of column names while mapping sheet to entriesreg.xls [rev2.62]
+					  You can use all excel formulae for calculated columns while importing.
+					  All calculations done virtually & final results will be imported to the sheet.
+					  there are some points:
+						  To use '=SUM("A1:D1")' enter formula as 'SUM("A#:D#")' 
+						  To use '=A1+B1-C1' enter formula as  'A#+B#-C#'
+				  		  To use '=ROUND(A1,2)' enter formula as  'ROUND(A#,2)'
+							  i.e. use "#" for relative row numbers
+							  DO NOT start WITH '=' sign
+						  USE can also use column names as you were using previously like "A","B","C" etc.
+						  	  
+	1.1 Improvements : While booking entries thru entriesreg.xls it will show List of Ledgers to be created.
+    1.2 Improvements : Entries can be generated even if UAC enabled in VISTA / WIN 7
+    1.3 Improvements : Unused region (row/columns) now hidden for entriesreg.xls 
+	
+	2. 			New : Now user can directly reset the license within surrender counts provided.
+					  In case of inability of surrender due to hard-disk crash / pc upgrade etc.,
+					  previously user has to send license reset request stating the reason to the company.
+					  Now just install EazyAUTO4 on new / upgraded system
+					  		1. Select "Activate License"
+					  		2. Click on "Reset License" , follow instructions & complete the process
+					  		3. Activate the license.
+	3.			New : Now EazyAUTO4 can be run without "Admin" rights on clients machines in Vista/Win7.
+	4. 			New : Installer will chek msxml4 & will install automatically.
+					 Also downloaded files like "RTlibSetup.exe" & msxml4.msi will be saved to installer folder 
+
+--------------------------------------------------------------------------------------------------    
+[4.055]	17-12-2011
+--------------------------------------------------------------------------------------------------
+	1. 			New : a.You can map columns to import data in MultiModes.xls
+					  	Now you can use formulae instead of column names while mapping sheet to MultiModes.xls [rev1.30]
+					  	You can use all excel formulae for calculated columns while importing.
+					  	All calculations done virtually & final results will be imported to the sheet.
+					  	there are some points:
+						  To use [=SUM("A1:D1")] enter formula as [SUM("A#:D#")] 
+						  To use [=A1+B1-C1] enter formula as  [A#+B#-C#]
+				  		  To use [=ROUND(A1,2)] enter formula as  [ROUND(A#,2)]
+							  i.e. use "#" for relative row numbers
+							  DO NOT start WITH [=] sign
+						  USE can also use column names as you were using previously like "A","B","C" etc.
+					   b. Default groups for each column for automatic ledger creation
+
+    2.	Improvements : Multilevel Price List Template (NewPriceTemplate.xls) updated hence:
+    				   a. No need to save in Excel95 format just click on "Generate PriceList"    
+    				   b. This can sheet can mapped with other sheets.
+    				   c. Formulas can be used while mapping / importing from other sheet
+    
+	3.	Improvements : EntryReg.xls,Multimodes.xls,ledgertemplate.xls,dbkentries.xls,NewPriceTemplate.xls are now compatible with Excel2010
+	4. 	Improvements : Now Contra mode automatically detected for Bank Statement import from Excel.
+					   For this option Bank & Cash Ledgers Names must be exist in Tally.
+	5.  Improvements : While importing ledgers from excel ledgers opening balance will be altered with excel balance balance even if zero balance for existing ledger in tally.
+
+--------------------------------------------------------------------------------------------------    
+[4.056]	4-1-2012
+--------------------------------------------------------------------------------------------------
+	1.			Fixed : "Vocher total does not match" error for Credit Note with Commodity codes enabled.
+	2.          Fixed : Decimal point problem for standered Price while item creation from excel
+    3.         Add-on : Columnar Voucher Register with Multiple cost centers (max 40 columns)
+   	4.          Fixed : "Cost Center=on" option ignored while ledger creation from excel template
+	5.   Improvements : Now columns for discount etc can be inserted between Sales & VAT columns for assessible value calculation in entriesreg.xls
+	6.   Improvements : Amt & Qty Decimals can be defined from settings for import from excel.
+
+--------------------------------------------------------------------------------------------------
+[4.057]	18-1-2012
+--------------------------------------------------------------------------------------------------
+   1.    Improvements : Opens sheets to be mapped with template automatically in entriesreg.xls [2.64]
+   2.    Improvements : "Saving as" in another format from File menu of excel is disabled to avoid problems for entriesreg.xls
+   3.           Fixed : Negative Assessable value for Purchase transactions from entriesreg.xls
+   4.	        Fixed : List of new items display problem after refreshing entries from entriesreg.xls
+--------------------------------------------------------------------------------------------------
+[4.058]	2-3-2012
+--------------------------------------------------------------------------------------------------
+   1.	        Fixed : "Please correct Ledger amt/s as per inventory totals..." error for ledgers starting with comman names
+   2.	        Fixed : "Item Does not exist!" Error for items names greater than 50 character created from EazyAUTO4
+   3.	        Fixed : "Voucher Total do not match!" while booking entries with Commodity code enabled & invetory also supplied.
+   4.	        Fixed : "Please open Tally!" Error for Company Name greater than 50 characters.
+   5.	        Fixed : "No meaningful characters" Error while copying ledgers from one company to another.
+   6.    Improvements : New Items can be automatically created from "New Items" list.
+   7.    Improvements : Sheet Names list for sheet selection if excel file contains more than one sheet for BankStatement Import
+
+   8.	entriesreg.xls [2.65]
+		   a.	Fixed : "Invalid sheet name!" error while importing from another sheet & column name having extra space.
+		   b.	Fixed : Purchase invoice date column was skipping while importing from another sheet into entriesreg.xls
+		   
+   9.	dbkentries.xls 
+   		   a.	Fixed : "One Credit & All debits" from Receipt & Contra entries while booking entries from daybook.
+           b.	Fixed : Voucher No. width increased from 10 to 50 characters.
+
+   10. ItemTemplatex.xls   		   
+   		   a. 	Imprv : Effective Date for Standard Cost & Price column added.
+   		   
+   11.	Comman Improvements for entriesreg.xls,dbkentries.xls,NewPriceTemplate.xls,ledgertemplate.xls,MultiModes.xls,ItemTemplatex.xls
+		   a. 	Imprv : Autofill for blank cells using "{}" eg. {A} while importing using formulas.
+   		   b. 	Imprv : Auto-arrange windows after selecting source file to import.
+   		   c. 	Imprv : Arrange button added after "Select" button to open source sheet for arranging col names.
+   		   d. 	Imprv : Improved error handling.
+   		   e.	Imprv : Data only imported for visible columns while importing from other sheet.
+   		   f.	Imprv : "Saving as" in another format from File menu of excel is disabled to avoid problems.
+   		   g.	Imprv : Sheet Revision no validation for use of updated sheet with updated application
+--------------------------------------------------------------------------------------------------
+[4.059]	5-3-2012
+--------------------------------------------------------------------------------------------------
+	1. Add-on added for Wasan Motors:
+			a. Import Sales / Purchase with :
+					i. Item description in three lines
+					ii. Batch / Lot No.
+					iii. Buyers details
+	2. Improvements: 
+					a. It will create new Items, Units & Item Groups automatically for entriesreg.xls
+					b. User can enter Item Group Name, Unit & Decimals for unit while booking data
+					
+	3. Improvements: It will show "Data in use" on ThinClient if trying to open second instance.			
+	4. Improvements: It will activate previously minimized window of EazyAUTO4 if trying to open second instance.
+	5. Improvements: Startup time improved for client machines in LAN.
+	6. Add-on added : Multiple Cost Centers/Catagories for Multiple Modes Vouchers (Multimodes.xls)
+	7. Improvements : Bill-by-bill reference for non-party a/cs for entriesreg.xls
+--------------------------------------------------------------------------------------------------
+[4.060]	9-4-2012
+--------------------------------------------------------------------------------------------------
+    1. Fixed   : "Illigal redifinition of variable round" while Generating automatic entries.
+    2. Fixed   : "This feature requires MSXML4!" while licensing activities.
+    3. Fixed   : Automatic Updation problem
+    4. Fixed   : Alias wise  entries works fine in Tally7.2 but creates duplicate ledgers in Tally.ERP9 
+    5. Imprv   : If not starting EA4, "Safe Mode" can be used for starting EazyAUTO.
+				 -CREATE shortcut with command line : "\EA4-PathName\auto4.exe ebapp.app /safe"
+    6. Imprv   : "Default Credit Period (credit days)" column added for ledgers template.
+    7. Imprv   : EA4 will now ignore {space} {,} {.} in ledger/item  names & will book entries (EntriesReg.xls)
+    7.1 Fixed  : Date format for Ref. column after importing entries in entriesreg.xls
+    8. Imprv   : Tools : "Copy Ledgers to new company", it is possible to make op.balances as zero in new company
+    9. Imprv   : Narration width increased from 50 to 250 for Bank Statements Import
+   10. Imprv   : "Unique Entry Code" column added for EntriesReg.xls for overwrite existing entries in Tally.
+
+--------------------------------------------------------------------------------------------------
+[4.061]	12-4-2012
+--------------------------------------------------------------------------------------------------
+    1. Minor enhancements & bug fixes.
+--------------------------------------------------------------------------------------------------
+[4.062]	21-4-2012
+--------------------------------------------------------------------------------------------------
+    1. Imprv  	: Aliaswise entries for multimodes.
+    2. Imprv  	: Word "Ch.No." if combining particular & ch.no. column for Bank Register.
+    3. New  	: Create "Cost Centers" using excel templet provided.
+    4. Imprv  	: "Skip" button added for new items deducted to book partno/alias  wise items.
+    5. New		: Add-on "Stock Journals" with godowns can be imported from Excel.
+    6. Imprv	: Receipts entries thru entriesreg.xls with inventory is possible.
+    7. Imprv	: Journal entries for stock adj thru entriesreg.xls with inventory is possible.
+    8. Imprv	: "Leader Heads" also can be imported while importing vouchers for Entriesreg.xls
+    9. Imprv	: Improved entries generation speed.
+   10. Fixed	: EA4 doesnt closes.
+   11. Imprv	: No need to stay on main window of EA4 to use global ledger List. 
+   12. Fixed	: Correct Receipt / Payments totals for contra entries for BankStatements import
+   13. Imprv    : "Undo Booked Entries" for Bank Statement Import
+--------------------------------------------------------------------------------------------------
+[4.063]	24-4-2012
+--------------------------------------------------------------------------------------------------
+	1. Fixed   : Rounding message for entriesreg.xls was introduced in 4.062
+	2. Imprv   : Sub groups can be entered in entriesreg.xls's setting sheet for auto ledger creation [2.070]
+	3. Fixed   : "Allocation..." error in Tally.ERP9 rel 1.1, if items created thru EA4
+--------------------------------------------------------------------------------------------------
+[4.064]	7-5-2012
+--------------------------------------------------------------------------------------------------
+	1. New	   : Zero value entries can be booked thru entriesreg.xls [2.71], enable from settings.
+	2. New	   : Invoice Date column added in daybook template.
+	3. Fixed   : Locking cells "AA" & above in multimodes templates.
+	4. Fixed   : Invoice date problem in entriesreg.xls
+    5. Imprv   : EA4 will now ignore {space} {,} {.} in ledger names & will book entries (dbkentries.xls)
+    6. Imprv   : EA4 will automatically create groups / units / categories while importing items from excel
+    7. Imprv   : Again Ref enabled for All ledgers in multimodes template.
+    8. Imprv   : Special character allowed in daybook entries from excel.
+
+--------------------------------------------------------------------------------------------------
+[4.065]	22-5-2012
+--------------------------------------------------------------------------------------------------
+    1. Fixed  : negative amount takes debit effect in purchase entry via entriesreg.xls
+    2. Fixed  : Ledgertemplate , grouptemplate etc. cell locking problem
+    3. Fixed  : Some minor changes
+--------------------------------------------------------------------------------------------------
+[4.066]	25-5-2012
+--------------------------------------------------------------------------------------------------
+    1. Fixed  : EA4 hangs if there is no internet connection detected.
+--------------------------------------------------------------------------------------------------
+[4.067]	3-7-2012
+--------------------------------------------------------------------------------------------------
+    1. Imprv  : "VAT dealer type" column added in ledgertemplate 
+    2. Imprv  : VoucherTypeName column added for entriegreg.xls [2.72]
+    3. Minor Enhacements
+    4. Imprv : unlimited lines for item description. Separe lines using "|" character.
+    5. Imprv : Buyers details add-on : will automatically be taken from Tally if not available in excel sheet.
+    6. Fixed : Double bill reference in entry posted from multimode template.
+    7. Fixed : "&" in voucher type name.
+    8. Imprv : Detects empty voucher modes for DayBook entries from excel.
+--------------------------------------------------------------------------------------------------
+[4.068]	4-9-2012
+--------------------------------------------------------------------------------------------------
+    1. Imprv : Qty & Rate columns can be exported to Excel from AUTO entry screen (AUTO Qty -Addons)
+    2. Imprv : New ledgers detection can be disabled while posting vouchers from entriesreg.xls
+    3. Imprv : Assessable value for "Additional Tax" for entriesreg.xls
+    4. Imprv : Add-on updated "Order Details for Sales & Purchase" for buyer details.
+    5.   New : Sales & Purchase Orders can be booked using entriesreg.xls (Add-on)
+    6.   New : Delivery & Receipt Notes can be booked using entriesreg.xls (Add-on)
+    7. Fixed : Dr/Cr Total Mismatch for Journal-X with Inventory
+    8. Imprv : VAT Class can be set in entriesreg.xls [useful when new led detection disabled]
+    9. Imprv : No need to remove dates for multiple items in single voucher (entriesreg.xls)
+   10.   New : Expense Entries with TDS Allocation (Add-on) 
+--------------------------------------------------------------------------------------------------
+[4.069]	7-9-2012
+--------------------------------------------------------------------------------------------------
+    1. New : Instant Renewal : Eazy Online Renewal option added under "License Details" or "Activate License"
+             You can make online payment using NetBanking or Credit Card with more ease and conveniance.
+             You can renew license anytime or anyday, even on national holiday.
+--------------------------------------------------------------------------------------------------
+[4.070]	24-12-2012
+--------------------------------------------------------------------------------------------------
+   1. Fixed : Assessable Value for multiple Sales Ledgers
+   2. Fixed : VAT Rounding for AUTOEntry with AUTOInventory
+   3. Fixed : Bankinstrument Details add-on 
+   4. Fixed : In demo, Items can be created without PartNumbers.
+   5. Imprv : New Columns added for ledgertemplate like tel,mob no., contact person, email etc.
+   6. Imprv : Tracking number added for Buyer Details add-on
+   7. Imprv : Bank Instrument addon - Sales & Contra entries with Instrument Details
+   8. Fixed : Bank Instrument addon - Instrument Date not coming if date format changed, now any date type accepted.
+   9. Imprv : voucher date will be taken if date is blank for instrument.
+  10. Imprv : Discount / Actual Qty columns added in entriesreg.xls (Columnar Format)
+  11. Imprv : Expiry / Mgf Date columns added for Add-ON(Batch Details)
+--------------------------------------------------------------------------------------------------
+[4.071]	26-02-2013
+--------------------------------------------------------------------------------------------------
+   1. Imprv : minor improvements in entriesreg.xls [2.76]
+   2. Fixed : Assessible Value for Additional Tax
+   3. Imprv : Groupped entries without inventory in Entriesreg.xls
+--------------------------------------------------------------------------------------------------
+[4.072]	23-04-2013
+--------------------------------------------------------------------------------------------------
+   1. Imprv : Bank Statements import time improved
+   2. Imprv : Aliaswise entries booking now possible for Bank Statements
+   3. Fixed : ItemTemplate for Rate of VAT  locked after 2nd row [1.23]
+--------------------------------------------------------------------------------------------------
+[4.073] [16-8-2013]
+--------------------------------------------------------------------------------------------------
+	1. Fixed : "_parent" error while importing bank statments
+	2. Fixed : 'Items already exist error' while used 'modify' option in Item Template
+	3. Imprv : 'Vch No.' and 'Vch Type' column added in Stock Journal Add-on
+	4. Imprv : Converts negative amts as positive in Bank Statement import
+	5. Imprv : Item length increased upto 100 characters for item creation via excel
+	6. New	 : BOM,Alternet Unit,Excise Details add-on added in Item Template	
+	7. Imprv : Ledger Templated updated with new columns
+	8. Imprv : Zero rate Inventory can be Imported.
+	9. New	 : MultiCurrency ADD-ON added FOR Columnar Vourchar Register	
+   10. Fixed : Multi Journal -ADD-ON skips first two amounts
+   11. Fixed : Voucher Number truncated TO 15 characters IN Daybook Template now MAX 50 characters.
+--------------------------------------------------------------------------------------------------
+[4.074] [11-9-2013]
+--------------------------------------------------------------------------------------------------
+   1. Fixed : Dr/Cr total does NOT match ERROR FOR Jrnl-X AND Pymt-X
+   2. Fixed : Billed & Actual Qty bug
+--------------------------------------------------------------------------------------------------
+[4.075] [19-9-2013]
+--------------------------------------------------------------------------------------------------
+   1. Fixed : auto.xls Import from excel FOR auto entries
+   2. Fixed : Billed & Actual Qty bug
+--------------------------------------------------------------------------------------------------
+[4.076] [4-1-2014]
+--------------------------------------------------------------------------------------------------
+   1. Imprv : Add new Bank" button added to create new bank for Bank Statement Import
+   2. Imprv : "How to start?" button added for new users
+--------------------------------------------------------------------------------------------------	
+[4.077] [4-3-2014]
+--------------------------------------------------------------------------------------------------
+   1. Imprv : Entries with Bank Details Allocation made compatible with Rel 4.8 
+   2. Fixed : Purchase entries booking thru multi-modes template
+   3. Fixed : Purchase entries booking using multi-currency 
+   
+
+--------------------------------------------------------------------------------------------------	
+[4.078] [21-4-2014]
+--------------------------------------------------------------------------------------------------
+1. Fixed : Billed and actual qty in columnar register
+
+--------------------------------------------------------------------------------------------------	
+[4.079] [13-6-2014]
+--------------------------------------------------------------------------------------------------
+1. Fixed : "No Internet connection detected" error
+2. Fixed : Bank Instruments details for multi ref add-on
+3. Fixed : Stock Journal combined entry problem
+4. Fixed : Rounding error for 4 decimals in daybook template
+5. Fixed : minor operational issues.
+
+--------------------------------------------------------------------------------------------------	
+[4.080] [17-6-2014]
+--------------------------------------------------------------------------------------------------
+1. Imprv : Remove special chr from multi columnar reg (Entriesreg.xls)
+2. Imprv : Modify items data only for not empty columns (Items template)
+3. Fixed : Daybook total mismatch error for same ledgers in one entry.
+4. Imprv : Combine entry in daybook
+
+--------------------------------------------------------------------------------------------------	
+[4.081] [28-10-2014]
+--------------------------------------------------------------------------------------------------
+1. Imprv : Tally and Auto4 hangs when Google Inputs Tools installed in Win7, Info message added.
+2. Fixed : Voucher Type name width extended to 55 characters
+3. Fixed : Similar Bank and Ledger name set entry to Contra
+4. Imprv : AutoLedger replacement for Bank Statement Import
+
+--------------------------------------------------------------------------------------------------	
+[4.082] [17-11-2014]
+--------------------------------------------------------------------------------------------------
+1. Imprv : Undo Entries Option added for Daybook and multimode template
+2. Fixed : Password screen remains active after login.
+3. Imprv : Entries having Zero Party Ledger amount can be booked thru CVR
+--------------------------------------------------------------------------------------------------	
+[4.083] [04-05-2015]
+--------------------------------------------------------------------------------------------------
+1. Fixed : multi currency 
+2. Fixed : BID for Payment mode for columnar register
+3. Imprv : Buyer Details Add-ons : Consignee Details
+4. Imprv : Buyer Details Add-ons : State and pin while creating new ledgers
+5. Imprv : Order Details Add-ons : Order Details and Dispatch Details
+6. New   : Addon: FRR Shares Sales Contract import via HTML
+7. Fixed : Zero Value Entries in columnar voucher register
+8. Imprv : CostLevel can entered using voucher type column with "|" character in columnar register
+9. Imprv : Discount2 can be entered  with "|" character in columnar register
+10. Fixed : Item creation with alternate units (Add-on)
+11. Imprv : Ledger creation with multiple opening billwise break-ups
+12. Fixed : Purchase,Journal and Payment Vouchers with Cost Centers in Daybook format
+13. Fixed : Items with Alternate Units and Opening Balance (Add-on)
+14. Imprv : Ctra-X mode added for columnar register
+15. Fixed : FRR Shares (Add-on) : Intraday Entries
+16. Imprv : Instrument Details for column "D"
+--------------------------------------------------------------------------------------------------	
+[4.084] [04-05-2015]
+--------------------------------------------------------------------------------------------------
+1.  Imprv : Default Ledger Allocations for Stock Items (Add-on for Items Creation)
+2.  Fixed : Unique Entrycodes & existing vouchers overwrite for CVR (Columnar Vch Register)
+3.  Imprv : Rate per unit for alternate units in CVR
+4.  Imprv : Combine entry on voucher number (CVR)
+
+--------------------------------------------------------------------------------------------------	
+[4.085] [17-06-2015]
+--------------------------------------------------------------------------------------------------
+1.   New: Receipt Printing from Excel Sheet (Add-on)
+2. Fixed: Import Column AL to AP for LedgerTemplate 
+3. Fixed: Tally 7.2 Import Error "Memory Voilation" for CVR
+4. Fixed: Multicurrency rate for CVR
+5. Fixed: Daybook dr/cr total & error while booking 
+5. Fixed: Daybook cost centers entry
+6. Imprv: Unique Entry Code column for voucher overwrite for Multi Modes Template
+--------------------------------------------------------------------------------------------------
+[4.086] [26-08-2015]
+--------------------------------------------------------------------------------------------------
+1. Fixed: Actual Qty appears even zero actual qty.
+2. Fixed: Bill Ref Date for Purchase in Tally.ERP Rel 5.0
+3. Fixed: Zero Rate in Entry
+4. Fixed: Duplicate Bank Name Saving in Bank Statement Import
+5. Fixed: Bank Instrument Details for Entry having Cash ledger
+6. Fixed: Banks Lists overwrites after doing update.
+7. Imprv: Auto ledger / item detection, now it will not show list for creation, can be skipped.
+--------------------------------------------------------------------------------------------------
+[4.087] [16-10-2015]
+--------------------------------------------------------------------------------------------------
+1. Imprv: New Demo restriction added. Now user can book actual amount entries in demo (internet required).
+2. Imprv: Minor fixes
+3. Imprv: Safe Mode Level for demo activation 
+--------------------------------------------------------------------------------------------------
+[4.088] [20-10-2015]
+--------------------------------------------------------------------------------------------------
+1. Imprv: Safe Mode Level for demo activation 
+--------------------------------------------------------------------------------------------------
+[4.089] [16-11-2015]
+--------------------------------------------------------------------------------------------------
+1. Imprv: Last Bank Statement name and path will be saved
+2. Imprv: Minor fixes
+3. Imprv: Voucher No for Bank Statements imported from Excel
+4. Imprv: Excel Templates now Excel 64Bit compatible.
+--------------------------------------------------------------------------------------------------
+[4.090] [9-01-2016]
+--------------------------------------------------------------------------------------------------
+1. Fixed : Credit Note with MultiCurrency error
+2. Imprv : Rounding error for 0.01 is automatically adjusted in daybook entries imported from excel
+3. Imprv : BID added for Credit Note thru CVR
+--------------------------------------------------------------------------------------------------
+[4.091] [9-01-2016]
+--------------------------------------------------------------------------------------------------
+1. Fixed : Credit Note with Inventory error in CVR 
+2. Fixed : Sales with Inventory error in CVR
+3. Fixed : Undo Entries option enabled in Daybook
+--------------------------------------------------------------------------------------------------
+[4.092] [14-06-2016]
+--------------------------------------------------------------------------------------------------
+1. Fixed : Tally.Erp(64bit) connectivity problem fixed
+2. Imprv : Updates VAT rates / Class  while creating items in Tally.ERP Rel 5.x 
+3. Imprv : Now new Ledgers can be created automatically from Daybook Template
+4. Imprv : Now Daybook has option to overwrite / update existing entries with new entries.
+5. Imprv : Templates (Daybook,Multimode,Items,Columnar) updated.
+			CVR : Max Rows adds + 30 rows automatically,'=' not imported for blank columns
+6. Imprv : Minor updates in Licensing forms. (Use F12 to use Offline Licensing Option)
+7. Imprv : Addl VAT Check mark removed from CVR Screen
+8. Imprv : New Ledgers detection for AutoLedger Replacement in BankStatement Import from Excel
+9. Imprv : Bank Name width expanded to 60 chrs in [Manage Banks] Option.
+10. Fixed: Unnecessarily detects new ledgers as "Rounding" in Daybook
+
+--------------------------------------------------------------------------------------------------
+[4.093] [19-7-2016]
+--------------------------------------------------------------------------------------------------
+1. Fixed : Batch & Godown problem [combine / unconbine Items/ Vch No.]	
+2. Imprv : Narration length increased to 254 characters
+
+--------------------------------------------------------------------------------------------------
+[4.094] [5-1-2017]
+--------------------------------------------------------------------------------------------------
+1. Fixed : Ref No. in Columnar Voucher Register with Multi Currency
+2. Fixed : Ref No. in Multi Mode Register.
+3. New	 : Cargo Details for custom TDL [Add-on]
+--------------------------------------------------------------------------------------------------
+[4.095] [5-4-2017]
+--------------------------------------------------------------------------------------------------
+1. Fixed : RegDeleteKeyEx error removed for windows XP
+2. Fixed : Takes batch no for first Item only, if [CombineItems] check box checked.
+3. Fixed : ODBC 64 bit to 32 conversion on startup.
+4. Imprv : Default Ledger Allocation for Items Creation in Rel. 5.5.4 and above
+5.   New : ChequeRange Column added for CVR
+6.   New : Delivery Note No. & Date columns added in cvr for sales in Dispatch Details
+--------------------------------------------------------------------------------------------------
+[4.096] [2-7-2017]
+--------------------------------------------------------------------------------------------------
+1.   New : GST Columns added for Ledger Templates [1.048]
+2.   New : GST Columns added for Item Templates [1.28]
+
+--------------------------------------------------------------------------------------------------
+[4.097] [7-7-2017]
+--------------------------------------------------------------------------------------------------
+1.   Fixed : Some Minor Issues.
+--------------------------------------------------------------------------------------------------
+[4.098] [4-8-2017]
+--------------------------------------------------------------------------------------------------
+1.   Fixed : Some Minor Issues.
+2.   Imprv : It automatically adds application folder to Trusted Locations of Excel
+--------------------------------------------------------------------------------------------------
+[4.099] [27-9-2017]
+--------------------------------------------------------------------------------------------------
+1.   Fixed : Item Description taken for only 1st Item.
+2.   Imprv : New GST columns added [Entriesreg.xls]
+--------------------------------------------------------------------------------------------------
+[4.100] [20-10-2017]
+--------------------------------------------------------------------------------------------------
+1.    New : Faster Data Booking Option for CVR (Beta)
+2.  Fixed : Tally7.2 "State Object" error, option added in Settings
+3.  Fixed : Debit/Credit Note. Original Invoice Date/No. for CVR
+4.  Fixed : DealerType-Regular for CVR (Buyer Add-on)
+--------------------------------------------------------------------------------------------------
+[4.102] [13-02-2018]
+--------------------------------------------------------------------------------------------------
+1.    New : Datewise Taxrates for Items
+2.    New : VAT for UAE for Ledger Creation and CVR mode entries
+--------------------------------------------------------------------------------------------------
+[4.103] [28-02-2018]
+--------------------------------------------------------------------------------------------------
+1.    New : GST Details Column added in CVR for Stock Item Creation
+2.  Fixed : Stock Group will be created automatically in CVR (Set in Settings)
+3.  Fixed : Suppliers Inv No. / Date Column added in CVR
+4.    New : In demo in single voucher,150 items can be imported (prev. it was 5 only)
+5.    New : Ledger Creation with GST fields in CVR (Standard VERSION)
+6.    New : Multiple Godowns Opening Stock can be posted rowwise in Item Template
+7.    New : License Key can be retrieved using email ID (mobile number required for OTP)
+--------------------------------------------------------------------------------------------------
+[4.104] [13-10-2018]
+--------------------------------------------------------------------------------------------------
+1.    Fixed : Ez-PlaceHolder as Item Name in Demo
+2. 	  Fixed : Items Import to Item Template (1.29) - 1.30
+--------------------------------------------------------------------------------------------------
+[4.105] [22-02-2019]
+--------------------------------------------------------------------------------------------------
+1.    Imprv : Multiple Alias for Ledgers to import from excel template
+2. 	  Imprv : Itemwise Trade Discount for Entries (entriesreg.xls [2.86])
+--------------------------------------------------------------------------------------------------
+[4.107] [28-06-2019]
+--------------------------------------------------------------------------------------------------
+1.    Fixed : Credit Note with multi currency voucher total error thru CVR
+2.    Imprv : Message updated for new ledgers / items in CVR
+3.    Imprv : BRS added in DayBook Template
+--------------------------------------------------------------------------------------------------
+[4.108] [18-07-2019]
+--------------------------------------------------------------------------------------------------
+1.    Fixed : Special Character removed from macid for licensing 
+2.    Imprv : GST Fields validation added with Offline GSTIN validation thru CVR
+3.    Imprv : GST & TDS Calculator added [Alt+C]
+--------------------------------------------------------------------------------------------------
+[4.109] [22-07-2019]
+--------------------------------------------------------------------------------------------------
+1.    Imprv : Speed increased for Ledgers & Items Templates
+2.    Imprv : Registry updation issue solved for CVR [2.87],DBK [1.34],Multi DRCR [1.64] Templates 
+--------------------------------------------------------------------------------------------------
+[4.110] [12-09-2019]
+--------------------------------------------------------------------------------------------------
+1.    Fixed : e-Fund Transfer added for BRS Add-on thru CVR
+2.    Imprv : GST Details added for Entries, Ledgers & Items in Daybook
+3.    Imprv : Bank Reconciliation Add-on added in Daybook
+--------------------------------------------------------------------------------------------------
+[4.111] [13-09-2019]
+--------------------------------------------------------------------------------------------------
+1.    Imprv : Use Batch,Mfg and Expiry columns added for Item Tamplate [1.31]
+--------------------------------------------------------------------------------------------------
+[4.113] [26-03-2020]
+--------------------------------------------------------------------------------------------------
+1.    Imprv : Virtual Machine detection added for licensing 
+--------------------------------------------------------------------------------------------------
+[4.115] [09-04-2020]
+--------------------------------------------------------------------------------------------------
+1.    Fixed : Virtual Machine detection added for licensing 
+2.    Fixed : Alias 'autoo' not found!
+--------------------------------------------------------------------------------------------------
+[4.116] [10-06-2020]
+Imprv		: Beta licensing enabled for Virtual Machine / Cloud server
+--------------------------------------------------------------------------------------------------
+[4.117] [29-06-2020]
+Imprv		: Avoid errors / mistakes due to date format issue in Bank Statement Import
+Imprv		: Balance column added in Bank Statement import
+Fixed		: Field 'State' not found error while creating new ledger thru "Import Bank Statement"
+Imprv		: Detection of Educational Mode of Tally.Erp9 added in CVR
+Fixed		: Trade Discount if optional qty filled in entriesreg.xls / columnar voucher reg.
+Fixed		: Detection of new ledgers having CHR(13) while booking entries thru CVR
+Imprv		: Detection of Book Starting Date of Tally company added in CVR/Bank Statement import
+--------------------------------------------------------------------------------------------------
+[4.118] [15-8-2020]
+Imprv		: Buyer Details can be added using alias thru CVR
+Imprv		: Entry can be done using alias thru CVR
+Imprv		: No need to activate consignee details for buyer details.
+Imprv		: licx6 : New Hard Drive Detection Improved for Licensing.
+Imprv		: Bank Statement Descending Transactions issue fixed.
+Fixed		: Space after ledger in inv allocation (CVR)
+Fixed		: Inventory Allocation Validation
+Imprv		: Show Company's GSTIN before booking entries (CVR)
+Imprv		: Disable Date validation switch added for BankStatements
+Removed		: Immidiate Open EA4 after installation (for Admin/User issue)
+Imprv		: GST Validation warnings now simplified for CVR
+--------------------------------------------------------------------------------------------------
+[4.119.1] [23-11-2020]
+Imprv		: Tally License Check now optional from settings
+Fixed		: Wrong Inventory allocation warning for other than sales,purchase transactions
+--------------------------------------------------------------------------------------------------
+[4.119.2] [19-12-2020]
+Imprv		: TallyPrime connectivity updated.
+--------------------------------------------------------------------------------------------------
+[4.120] [2-1-2021]
+Imprv		: TLS 1.2 issue for windows 7 & IE8 fixed
+Fixed		: BankStatement Date order issue
+Imprv		: Prev. Activated machines name will be displayed while activating on new machine.
+--------------------------------------------------------------------------------------------------
+[4.121] [1-3-2021]
+Fixed		: Stock Journal 'Ref' error
+Fixed		: CVR 'MylocalAnswer' error
+--------------------------------------------------------------------------------------------------
+[4.122] [4-3-2021]
+Fixed		: Daybook 'ChqRange' error
+Imprv		: Throttle
+--------------------------------------------------------------------------------------------------
+[4.123] [8-4-2021]
+Imprv		: Connectivity improved 
+Imprv		: Buyer Details can be taken from Excel or Tally (Option added)
+Imprv		: AMC & Expiry can be seen on Title Bar
+Fixed		: Error due to comma format in DayBook Template (Template updated 1.36)
+Fixed		: Element 'Statename' error for Tally 7.2 thru CVR
+Fixed		: Auto Item Creation error for Tally 7.2 thru CVR
+--------------------------------------------------------------------------------------------------
+[4.124] [21-4-2021]
+--------------------------------------------------------------------------------------------------
+Imprv		: Multiple Alias detection for ledger thru CVR
+Fixed		: False Inventory Allocation Error for without inventory entries thru CVR
+Imprv		: Cost Center setting for Ledger Creation thru CVR 
+Imprv		: Auto State/POS update from GSTIN for empty states in CVR
+Imprv		: Auto Country update for empty country in CVR (from settings)
+--------------------------------------------------------------------------------------------------
+[4.125] [8-5-2021]
+--------------------------------------------------------------------------------------------------
+New			: Cloud connectivity added for CVR.
+Imprv		: PIN code for EWayBill for Buyer's address thru CVR added
+--------------------------------------------------------------------------------------------------
+[4.126] [1-7-2021]
+--------------------------------------------------------------------------------------------------
+Imprv		: Zero Qty Stock Journals can be Imported [Enable from settings]
+--------------------------------------------------------------------------------------------------
+[4.127] [20-11-2021]
+--------------------------------------------------------------------------------------------------
+Imprv		: Use Vch No. as New Ref. No. for Sales [Enable from settings]
+Imprv		: Daybook mix case for : with and without items for multiple same ledger in same entry.
+Fixed		: Long narration (more than 254 chars) for VMM 
+Fixed		: Errors LIKE(usebatch etc) Items creation from DBK
+Fixed		: Error 'curledstr' for CVR
+--------------------------------------------------------------------------------------------------
+[4.128] [28-11-2021]
+--------------------------------------------------------------------------------------------------
+Fixed		: Batch allocation without item combine for same item entry in CVR
+--------------------------------------------------------------------------------------------------
+[4.129] [25-12-2021]
+--------------------------------------------------------------------------------------------------
+Imprv		: TallyPrime Rel. 2.0.1 support added
+--------------------------------------------------------------------------------------------------
+[4.130] [13-01-2022]
+--------------------------------------------------------------------------------------------------
+Imprv		: Tally on Cloud support added for MultiModes
+Imprv		: Tally on Cloud support added for BankStatements
+--------------------------------------------------------------------------------------------------
+[4.131] [11-03-2022]
+--------------------------------------------------------------------------------------------------
+Imprv		: Multi Row BRS for DayBook (Add-on)
+Imprv		: Tally on Cloud support added for BankStatements
+--------------------------------------------------------------------------------------------------
+[4.132] [18-03-2022]
+--------------------------------------------------------------------------------------------------
+Fixed		: Separate Bank Date for Multi Refs for Same entry. Multi Row BRS for DayBook (Add-on)
+--------------------------------------------------------------------------------------------------
+[4.135] [31-05-2022]
+--------------------------------------------------------------------------------------------------
+Fixed		: PIN code for Buyer Details add-on
+Fixed		: Ledger Address while creating new ledgers thru CVR for Buyer Details Add-on
+Imprv		: Issue with licensing in windows 7 fixed
+--------------------------------------------------------------------------------------------------
+[4.136] [9-07-2022]
+--------------------------------------------------------------------------------------------------
+Fixed		: License retrieval using OTP
+--------------------------------------------------------------------------------------------------
+[4.137] [8-09-2022]
+--------------------------------------------------------------------------------------------------
+Imprv		: Some minor enhancements / changes
+--------------------------------------------------------------------------------------------------
+[4.138] [5-10-2022]
+--------------------------------------------------------------------------------------------------
+New			: Direct DayBook Import from Excel Option added. 
+--------------------------------------------------------------------------------------------------
+[4.139] [9-10-2022]
+--------------------------------------------------------------------------------------------------
+Fixed		: Memory Access Voilation while Refreshing Ledger in Tally.ERP9 6.4
+				Disable : Use Tally PRIME Mode from settings
+--------------------------------------------------------------------------------------------------
+[4.140] [18-11-2022]
+--------------------------------------------------------------------------------------------------
+Imprv		: DayBook Entries Posting on Cloud Company.
+			  Ledgers Detection on/off  for	DayBook
+--------------------------------------------------------------------------------------------------
+4.141 [12-3-2023]
+1. Fixed	: UnExpected error due to zero value entries and throtal value=1
+2. Fixed	: UnExpected error due to & sign in voucher no
+3. Fixed	: CVR: &amp; in Narration
+4. Imprv	: AUTO4Demo restriction revmoded from Item Name in CVR
+5. Fixed	: Zero Valued entries posting with Inv Mode Off : it was showing posted but not
+--------------------------------------------------------------------------------------------------
+4.142 [28-4-2023]
+--------------------------------------------------------------------------------------------------
+1. Imprv	: Create New Ledgers & Items without detecting.
+--------------------------------------------------------------------------------------------------
+4.143 [29-4-2023]
+--------------------------------------------------------------------------------------------------
+1. Imprv	: if rate not entered in CVR it will calculate automatically in CVR
+2. Imprv	: 'Undo Entries' option added in Stock Journal
+3. fixed	: Amount in crores in DBK was giving Dr/Cr mismatch error
+4. Fixed	: BRS issue in DBK
+--------------------------------------------------------------------------------------------------
+4.144 [16-5-2023]
+--------------------------------------------------------------------------------------------------
+1. Imprv	: 'Optional Voucher' option added for CVR,DBK and Multi DC templates
+--------------------------------------------------------------------------------------------------
+4.145 [26-5-2023]
+--------------------------------------------------------------------------------------------------
+1. Imprv	: State,Country,GST No added thru CVR for TallyPRIME 3.0 beta release
+--------------------------------------------------------------------------------------------------
+4.146 [20-6-2023]
+--------------------------------------------------------------------------------------------------
+1. Imprv	: Update for TallyPrime Release 3.0 for :
+				a. CVR with GST Validation
+				b. Item Creation
+2. Imprv	: Updated sample template added for CVR				
+3. Imprv	: Updated sample template added for Item Creation				
+--------------------------------------------------------------------------------------------------
+4.147 [6-7-2023]
+--------------------------------------------------------------------------------------------------
+1. Imprv	: Update for TallyPrime Release 3.0 for  auto registration type
+--------------------------------------------------------------------------------------------------
+4.148 [14-7-2023]
+--------------------------------------------------------------------------------------------------
+1. Fixed	: HSN Description issue fixed for Tally Prime
+--------------------------------------------------------------------------------------------------
+4.149 [15-7-2023]
+--------------------------------------------------------------------------------------------------
+1. Fixed	: Item Name issue for Tally Prime
+--------------------------------------------------------------------------------------------------
+4.150 [20-7-2023]
+--------------------------------------------------------------------------------------------------
+1. Fixed	: GSTR-3B fix for purchase thru CVR in Prime Rel 3.0
+2. Imprv	: Part No as Item Name in TallyPrime Rel 3.0
+--------------------------------------------------------------------------------------------------
+4.151 [25-7-2023]
+--------------------------------------------------------------------------------------------------
+Fixed		: Slabwise Tax Rate for CVR
+--------------------------------------------------------------------------------------------------
+4.152 [28-7-2023]
+--------------------------------------------------------------------------------------------------
+1. Fixed	: Ledger Address and GSTIN from Ledger Template
+2. Fixed	: Ledger Address and GSTIN from CVR Template for Ledger Creation
+--------------------------------------------------------------------------------------------------
+4.153 [13-8-2023]
+--------------------------------------------------------------------------------------------------
+1. Imprv	: E-Invoice Generation add-on added for CVR
+2. Fixed	: Length increased for Ledger Name & Address for Ledger Template
+--------------------------------------------------------------------------------------------------
+4.154 [17-8-2023]
+--------------------------------------------------------------------------------------------------
+1. Imprv	: Import Einv QRCode details thru CVR [Addon]
+--------------------------------------------------------------------------------------------------
+4.155 [17-8-2023]
+--------------------------------------------------------------------------------------------------
+1. Fixed	: minor fixes for CVR
+--------------------------------------------------------------------------------------------------
+4.156 [19-12-2023]
+--------------------------------------------------------------------------------------------------
+1. Fixed	: Stock Journal in out issue
+--------------------------------------------------------------------------------------------------
+4.157 [26-12-2023]
+--------------------------------------------------------------------------------------------------
+1. Fixed	: Stock Journal issue [w/o in/out]
+--------------------------------------------------------------------------------------------------
+4.158 [26-12-2023]
+--------------------------------------------------------------------------------------------------
+1. Fixed	: Stock Journal issue [w/o in/out]
+--------------------------------------------------------------------------------------------------
+4.159 [26-12-2023]
+--------------------------------------------------------------------------------------------------
+1. New		: Trial Registration
+2. Imprv	: DayBook Template updated to 1.37
+
+--------------------------------------------------------------------------------------------------
+4.160 [09-03-2024]
+--------------------------------------------------------------------------------------------------
+1. New		: One click Import Purchase from GSTR2A and GSTR2B addon
+2. Fixed	: without inventory sales entry import through CVR amt doubles in GSTR1 in Tally
+--------------------------------------------------------------------------------------------------
+4.161-4.164 [20-03-2024]
+--------------------------------------------------------------------------------------------------
+1. Fixed	: GSTR-2A issues
+2. Fixed	: Licensing issue on Windows Server 2016
+--------------------------------------------------------------------------------------------------
+4.165 [31-03-2024]
+--------------------------------------------------------------------------------------------------
+1. Imprv	: GSTR-2A / 2B ITC applicablilty
+2. Fixed	: Ledger creation from multimode template
+--------------------------------------------------------------------------------------------------
+4.166 [31-03-2024]
+--------------------------------------------------------------------------------------------------
+1. Imprv	: Warning message about State wise TaxRegistration in TallyPrime
+--------------------------------------------------------------------------------------------------
+4.167 [22-04-2024]
+--------------------------------------------------------------------------------------------------
+1. Fixed	: Narration from multimode template
+2. Fixed	: Error while clickin on "New ledgers" label in CVR
+--------------------------------------------------------------------------------------------------
+4.168 [24-04-2024]
+--------------------------------------------------------------------------------------------------
+1. New		: Statusbar added in main menu
+2. New		: Shortcuts like Windows7 added for maintainance.  
+3. Imprv	: Open Template button added in DBK and Multimode templates
+4. Imprv	: Dates changed to 1-4-2024 for demo templates
+--------------------------------------------------------------------------------------------------
+4.169 [7-06-2024]
+--------------------------------------------------------------------------------------------------
+1.NEW 		: Carrier /Agent Name Column Added In CVR   && 7-6-2024, 10:52:06 PM 
+--------------------------------------------------------------------------------------------------
+4.170 [22-06-2024]
+--------------------------------------------------------------------------------------------------
+1. New		: Introduced AI Based PDF to Tally Bankstatement Import Addon 
+--------------------------------------------------------------------------------------------------
+4.171-4.183 [05-09-2024]
+--------------------------------------------------------------------------------------------------
+Imprv		: VCRuntime Detection added
+Imprv		: Graphics Libraries added
+Imprv		: Chqno Column Added for PDF TO TALLY
+Imprv		: Stats for descbalance
+Imprv		: Ehancements for PDF to Tally.
+Imprv		: AI Based Rules creation for Ledgers and Modes 
+--------------------------------------------------------------------------------------------------
+4.186 [11-09-2024]
+--------------------------------------------------------------------------------------------------
+Imprv		: Decimals for amount added from settings for PDF/Excel Bank statements addon
+--------------------------------------------------------------------------------------------------
+4.187 [17-09-2024]
+--------------------------------------------------------------------------------------------------
+Imprv		: Now missing entries will be added for currupted statements. for PDF to Tally addon.
+Imprv		: New AI algorithm for PDF to Tally addon.
+Imprv		: Export to Tally addon added for PDF conversion.
+--------------------------------------------------------------------------------------------------
+4.188 [25-09-2024]
+--------------------------------------------------------------------------------------------------
+Imprv 		: Page range option added for PDF to TALLY addon. Useful for single PDF has multiple statements.
+--------------------------------------------------------------------------------------------------
+4.189 [16-10-2024]
+--------------------------------------------------------------------------------------------------
+Imprv 		: Some improvements for SmartAI filter
+--------------------------------------------------------------------------------------------------
+4.190 [29-10-2024]
+--------------------------------------------------------------------------------------------------
+NEW 		: Modern GUI.New color themes. custom color themes can be created.
+--------------------------------------------------------------------------------------------------
+4.191 [18-11-2024]
+--------------------------------------------------------------------------------------------------
+Fixed 		: Tallyprime release 5 issue while company selection.
+--------------------------------------------------------------------------------------------------
+4.192 [25-12-2024]
+--------------------------------------------------------------------------------------------------
+Imprv 		: Encrypted PDF convertion
+Imprv		: Mode added for Rule List (PDF to Tally)
+--------------------------------------------------------------------------------------------------
+4.193 [18-1-2025]
+-------------------------------------------------------------------------------------------------
+Imprv 		: Date Format added for PDFtoTally Addon.
+--------------------------------------------------------------------------------------------------
+4.194 [31-1-2025]
+-------------------------------------------------------------------------------------------------
+Imprv 		: Some Improvements for PDF to Tally Add-on
+-------------------------------------------------------------------------------------------------
+4.195 [03-2-2025]
+-------------------------------------------------------------------------------------------------
+Fixed		: AutoUpdate issue fixed
+-------------------------------------------------------------------------------------------------
+4.196 [15-2-2025]
+-------------------------------------------------------------------------------------------------
+Fixed		: Minor issue fixed
+-------------------------------------------------------------------------------------------------
+4.198 [5-3-2025]
+-------------------------------------------------------------------------------------------------
+Imprv 		: PDF Conversion Speed Improved.
+-------------------------------------------------------------------------------------------------
+4.199 [6-3-2025]
+-------------------------------------------------------------------------------------------------
+Fixed 		: EzGetxxxInfoz() fixed
+-------------------------------------------------------------------------------------------------
+4.200 [7-3-2025]
+-------------------------------------------------------------------------------------------------
+Imprv 		: PDF conversion speed further improved.
+-------------------------------------------------------------------------------------------------
+4.201 [10-3-2025]
+-------------------------------------------------------------------------------------------------
+Imprv 		: PDF conversion speed further improved.
+-------------------------------------------------------------------------------------------------
+4.202 [14-3-2025]
+-------------------------------------------------------------------------------------------------
+Imprv 		: Ledger Name List search improved for PDF conversion add-on
+-------------------------------------------------------------------------------------------------
+4.203 [19-3-2025]
+-------------------------------------------------------------------------------------------------
+Imprv 		: Auto Update For PDF To TALLY add-on.
+-------------------------------------------------------------------------------------------------
+4.204 [22-3-2025]
+-------------------------------------------------------------------------------------------------
+Imprv 		: PDF conversion speed further improved.
+-------------------------------------------------------------------------------------------------
+4.205 [25-3-2025]
+-------------------------------------------------------------------------------------------------
+Fixed 		: Ailib updation process improved
+Imprv		: Srno column added while exporting from PDF to Excel (add-on)
+-------------------------------------------------------------------------------------------------
+4.206 [25-3-2025]
+-------------------------------------------------------------------------------------------------
+Imprv		: Password prompt enabled for some password protected PDFs
+-------------------------------------------------------------------------------------------------
+4.207 [4-4-2025]
+-------------------------------------------------------------------------------------------------
+Imprv 		: PDF resolution improvement
+-------------------------------------------------------------------------------------------------
+4.208 [15-4-2025]
+-------------------------------------------------------------------------------------------------
+Imprv 		: Trn ID column added to Cheque No column
+Imprv		: PDF Encryption detection improved. 
+-------------------------------------------------------------------------------------------------
+4.209 [22-4-2025]
+-------------------------------------------------------------------------------------------------
+Imprv		: PDF convertion improved.
+New			: Bank Charges Ledger can be set for PDF convertion from settings.
+-------------------------------------------------------------------------------------------------
+4.210 [9-5-2025]
+-------------------------------------------------------------------------------------------------
+Imprv		: PDF missing entries recovery improved for pdf.
+-------------------------------------------------------------------------------------------------
+4.211 [10-5-2025]
+-------------------------------------------------------------------------------------------------
+Imprv		: Speed improvement for PDF to Tally addon.
+-------------------------------------------------------------------------------------------------
+4.212 [14-5-2025]
+-------------------------------------------------------------------------------------------------
+Imprv		: Speed improvement for Excel to Tally for bankstatement addon.
+-------------------------------------------------------------------------------------------------
+4.213 [17-5-2025]
+-------------------------------------------------------------------------------------------------
+Fixed		: State length increased for "Dadra & Nagar Haveli and Daman & Diu" for CVR
+New			: Runtime filter added for PDF To Tally BankStatements Using Suspense ledger, Narr, TrnType
+New 		: Using runtime filter Ledgers can be replaced for Suspense
+New         : Using runtime filter Filtered entries can be deleted.
+New			: Remaining Suspense entries filter while SmartAI rule creation.
+-------------------------------------------------------------------------------------------------
+4.214 [03-6-2025]
+-------------------------------------------------------------------------------------------------
+Imprv		: GSTR2A - RCM for TallyPrime 5.0,5.1,6.0
+Imprv		: GSTR2B - RCM for TallyPrime 5.0,5.1,6.0
+Imprv		: MultiState support for GSTR2A/GSTR2B for TallyPrime 5.0,5.1,6.0
+New			: Change Theme button added
+Imprv		: Forms colors will be as per theme
+Imprv		: App rev date and time in statusbar
+Fixed		: Update check issue fixed.
+-------------------------------------------------------------------------------------------------
+[4.215] 05-6-2025
+-------------------------------------------------------------------------------------------------
+Imprv		: GSTR2A/B - % Tax Ledger on / Off
+Imprv		: GSTR2B/B - % Purchase Ledger on / Off
+Imprv		: GSTR2B/B - Bill No. in Narr on / Off
+-------------------------------------------------------------------------------------------------
+[4.216] 10-6-2025
+-------------------------------------------------------------------------------------------------
+Imprv		: Remaining Suspense Filter Improved
+Fixed		: Error on Book in Tally by Rightclick "BanksFilter" Solved
+Imprv		: CVR : Nil Tax Rated items purchase effect in 3B in TallyPrime6.0 
+-------------------------------------------------------------------------------------------------
+[4.217] 16-6-2025
+-------------------------------------------------------------------------------------------------
+Imprv		: Password prompt enabled for Excel BankStatements import thru PDF to Tally addon.
+Imprv		: Sheetname List enabled for Excel BankStatements import thru PDF to Tally addon.
+-------------------------------------------------------------------------------------------------
+[4.218] 26-6-2025
+-------------------------------------------------------------------------------------------------
+Fixed		: [AutoInserted Entries Filter] issue fixed for PDF to Tally addon.
+-------------------------------------------------------------------------------------------------
+[4.219] 22-11-2025
+-------------------------------------------------------------------------------------------------
+Imprv 		: 1-7-2025, Now Total 20Debit and 20Credit Columns can be Imported thru Voucher Multi Mode with addon.
+Imprv 		: 18-9-2025, Graphics Library Error Removed for PDF to TALLY.
+Fixed 		: 01-11-2025, Mfg Journal add-on finished product issue.
+Imprv 		: 20-11-2025, PDF / Excel Transaction limit for Bank Statements.
+Imprv		: List of Add-ons with description for license.
+Imprv		: New PDF-Lite Add-on introduced.
+-------------------------------------------------------------------------------------------------
+[4.220] 26-12-2025
+-------------------------------------------------------------------------------------------------
+Imprv		: Tools added for PDF to Tally Addon: Now user can delete pages [like 2-5 etc.] from PDF file physically.
+Imprv		: Length of POS increased for 'Dadra & Nagar Haveli and Daman & Diu' in CVR
+Imprv		: GST Registration types like E-COMMERCE OPERATOR etc. added for validation in CVR
+Imprv		: New ledger creation from Ledgers List in PDF to Tally addon.
+Imprv		: Old ledger alteration from Ledgers List in PDF to Tally addon.
+New			: Speed of Posting bank entries improved for PDF to Tally addon. Book 1602 entries in 45 secs
+New			: Automatic Ledger creation with group selection for PDF to Tally addon while booking entries
+New			: Daily/Monthly Balances for PDF to Tally addon. 
+New			: Daily/Monthly Transactions for PDF to Tally addon. 
+Fixed		: No entries was posting thru CVR if any transaction has zero value, but zero value not enabled in EazyAUTO4
+Imprv		: Now user can set these wise wallpaper.
+Fixed		: Default path for bank pdf selection.
+-------------------------------------------------------------------------------------------------
+[4.221] 30-12-2025
+-------------------------------------------------------------------------------------------------
+Fixed		: Undo entries option fixed for PDF to Tally Bank Statement Import
+-------------------------------------------------------------------------------------------------
+
